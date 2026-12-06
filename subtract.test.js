@@ -6,6 +6,10 @@ test('subtracts two positive numbers', () => {
   assert.equal(subtract(5, 2), 3);
 });
 
+test('subtracts two floating-point numbers', () => {
+  assert.equal(subtract(5.5, 2.5), 3);
+});
+
 test('subtracts a negative number', () => {
   assert.equal(subtract(-2, -5), 3);
 });
